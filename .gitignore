@@ -27,3 +27,4 @@ Thumbs.db
 *.sublime-project
 node_modules/
 trash/
+config.bat
